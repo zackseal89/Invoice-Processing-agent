@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets & local config
+.env
+.env.local
+*.key
+*.pem
+service-account*.json
+
+# ADK runtime
+.adk/
+
+# Agent runtime outputs (regenerated on every run)
+invoice_processing/data/agent_output/
+invoice_processing/data/alf_output/
+invoice_processing/data/investigation_output/
+invoice_processing/data/eval_results/
+invoice_processing/data/learning_sessions/
+invoice_processing/data/rule_discovery_cache.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
